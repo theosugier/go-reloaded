@@ -4,18 +4,22 @@ Projet Ynov B1 en Go.
 
 Le programme lit un fichier texte, le corrige et ecrit le resultat dans un autre fichier.
 
-Installer : 
+## Installer
 
 Il faut avoir Go installe (https://go.dev/dl/).
 
+```
 git clone https://github.com/theosugier/go-reloaded.git
 cd go-reloaded
+```
 
-Lancer : 
+## Lancer
 
+```
 go run . sample.txt result.txt
+```
 
-Ce qu'il fait: 
+## Ce qu'il fait
 
 - `(hex)` et `(bin)` : convertit le mot d'avant en decimal
 - `(up)`, `(low)`, `(cap)` : majuscules, minuscules ou premiere lettre en majuscule
@@ -24,9 +28,9 @@ Ce qu'il fait:
 - les `' '` sont colles aux mots qu'ils entourent
 - `a` devient `an` devant une voyelle ou un h
 
-Exemples: 
+## Exemples
 
-
+```
 1E (hex) files were added
 -> 30 files were added
 
@@ -38,4 +42,5 @@ I was sitting over there ,and then BAMM !!
 
 There it was. A amazing rock!
 -> There it was. An amazing rock!
+```
 

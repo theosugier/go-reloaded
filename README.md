@@ -19,11 +19,17 @@ cd go-reloaded
 go run . sample.txt result.txt
 ```
 
+## Tester
+
+```
+go test
+```
+
 ## Ce qu'il fait
 
 - `(hex)` et `(bin)` : convertit le mot d'avant en decimal
 - `(up)`, `(low)`, `(cap)` : majuscules, minuscules ou premiere lettre en majuscule
-- `(up, 2)` : pareil sur les 2 mots d'avant
+- `(up, 2)`, `(low, 2)`, `(cap, 2)` : pareil sur les 2 mots d'avant
 - la ponctuation `. , ! ? : ;` est collee au mot d'avant
 - les `' '` sont colles aux mots qu'ils entourent
 - `a` devient `an` devant une voyelle ou un h
